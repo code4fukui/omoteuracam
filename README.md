@@ -1,20 +1,29 @@
 # omoteuracam
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-A web application that captures photos using the device's camera.
+A Web/Code project by [Code for FUKUI](https://github.com/code4fukui).
 
-## Demo
-https://code4fukui.github.io/omoteuracam/
+**Live demo**: https://code4fukui.github.io/omoteuracam/
 
 ## Features
-- Captures photos in two stages
-- Provides a download button to save the captured image
 
-## Usage
-1. Click the "START" button to start the camera.
-2. Click the "SHOT 1" button to capture the first photo.
-3. Click the "SHOT 2" button to capture the second photo.
-4. Click the "DOWNLOAD" button to save the captured image.
+- Canvas-based rendering
+
+## Technology Stack
+
+**Browser modules (ES imports):**
+
+- [`Camera.js`](https://code4fukui.github.io/Camera/Camera.js)
+
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/omoteuracam/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
